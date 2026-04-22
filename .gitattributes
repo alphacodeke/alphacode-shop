@@ -1,0 +1,8 @@
+*.html linguist-vendored
+*.htm linguist-vendored
+
+*.html linguist-documentation
+*.htm linguist-documentation
+
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
